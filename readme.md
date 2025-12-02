@@ -47,7 +47,7 @@ This project demonstrates data structures, order processing, inventory control, 
 ## 📁 Project Structure
 ```
 Bakery-Management/
-│── bakery.py        # Main program file
+│── main.py        # Main program file
 │── README.md        # Documentation
 ```
 
@@ -58,7 +58,7 @@ Bakery-Management/
 1. Install Python 3.10+  
 2. Run the script:
 ```bash
-python bakery.py
+python main.py
 ```
 3. Select your role:
 ```
